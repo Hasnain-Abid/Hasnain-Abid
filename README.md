@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi there! 👋 I'm Hasnain Abid
 
-<!--
-**Hasnain-Abid/Hasnain-Abid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 About Me
+- 💻 Computer Science Student
+- 🛡️ Learning Cybersecurity & Digital Forensics (DFIR)
+- 🐧 Exploring Linux and Networking
+- 🌱 Continuously improving through hands-on labs and projects
 
-Here are some ideas to get you started:
+## 🛠️ Currently Learning
+- Linux
+- Git & GitHub
+- Networking (CCNA)
+- Digital Forensics (DFIR)
+- Python
+- Bash Scripting
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Featured Repository
+🔗 CyberSecurity-Journey
+
+A collection of my notes, labs, and projects as I build practical cybersecurity skills.
+
+## 🎯 Goals
+- Build a strong cybersecurity portfolio
+- Contribute to open-source projects
+- Learn through real-world labs
+- Start a career in Digital Forensics and Incident Response
+
+---
+⭐ Thanks for visiting my profile!
