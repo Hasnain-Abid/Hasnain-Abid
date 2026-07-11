@@ -10,7 +10,7 @@
 - Linux
 - Git & GitHub
 - Networking (CCNA)
-- Digital Forensics (DFIR)
+- Cyber Security
 - Python
 - Bash Scripting
 
